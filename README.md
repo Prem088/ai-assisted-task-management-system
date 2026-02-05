@@ -620,9 +620,12 @@ This project successfully demonstrates a full-stack task management system built
 
 ---
 
-##  License
+## License
 
-This project is created for educational and portfolio purposes.
+This project is created strictly as a Proof of Concept (POC) for evaluation purposes.
+All rights are reserved. The code is not licensed for commercial use, redistribution,
+or modification without explicit permission.
+
 
 ---
 
